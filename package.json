@@ -19,7 +19,7 @@
     "progressive-web-app"
   ],
   "author": "Swavoti South Africa (Pty) Ltd",
-  "license": "SEE LICENSE IN README.md",
+  "license": "MIT",
   "bugs": {
     "url": "https://www.swavoti-next-pwa.work.gd/"
   },
